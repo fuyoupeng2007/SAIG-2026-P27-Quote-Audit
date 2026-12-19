@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: fuyoupeng-p27
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: false
